@@ -4,6 +4,16 @@ venv/
 __pycache__/
 .pytest_cache/
 .tools/
+.claude/
+.codex
+.trae/
+audits/
+plan.md
+CLAUDE.md
+run_gnet_gpu.sh
+run_gpu_canary.sh
+run_gpu_full_ablation.sh
+提示词.md
 
 # Large or sensitive data
 data/
@@ -28,11 +38,11 @@ results/**/seed_*/
 results/**/runs/
 results/**/transfer_predictions/
 results/logs/
-
-# Row-level or high-noise analysis exports
-results/mimic/subgroup_design/mimic_24h5step_cohort_with_subgroup_flags.csv
-results/masld/fourth_benchmark/gru_gnet_seed0_latent_phenotypes.csv
-results/cross_domain/*/latent_alignment_pca_points.csv
+results/figures/
+results/run_registry_*.csv
+results/gpu_canary_report.json
+results/mimic_raw_masld_feature_timebin_coverage.csv
+results/manuscript/eighth_package/main_figures/Figure_2B_time_window_sample_size_summary.csv
 
 # Keep result summaries, tables, figures, and docs trackable
 !results/**/*.csv
@@ -41,3 +51,8 @@ results/cross_domain/*/latent_alignment_pca_points.csv
 !results/**/*.png
 !results/**/*.svg
 !results/**/*.tex
+
+# Row-level or high-noise analysis exports
+results/mimic/subgroup_design/mimic_24h5step_cohort_with_subgroup_flags.csv
+results/masld/fourth_benchmark/gru_gnet_seed0_latent_phenotypes.csv
+results/cross_domain/*/latent_alignment_pca_points.csv
