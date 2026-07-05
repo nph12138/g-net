@@ -1,0 +1,4 @@
+model_name: gru
+type: deep
+hidden_dim: 128
+

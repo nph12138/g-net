@@ -1,0 +1,5 @@
+dataset: masld
+experiment_group: main
+horizon: 1
+models: [locf, mlp, rnn, gru, transformer, mlp_gobs, mlp_gnet, rnn_gobs, rnn_gnet, gru_gobs, gru_gnet, transformer_gobs, transformer_gnet]
+

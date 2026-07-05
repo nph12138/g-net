@@ -1,0 +1,6 @@
+{
+  "domain_classifier_accuracy": 0.7209646229097941,
+  "domain_classifier_auc": 0.6810224682126731,
+  "pca_explained_variance_1": 0.2903194926776879,
+  "pca_explained_variance_2": 0.14956928220392401
+}

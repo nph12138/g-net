@@ -1,0 +1,32 @@
+dataset: masld
+experiment_group: corrected_checkpoint_protocol
+horizon: 1
+history_length: 3
+seeds: [0, 1, 2]
+epochs: 50
+models:
+  - locf
+  - mlp
+  - rnn
+  - gru
+  - transformer
+  - mlp_gobs
+  - rnn_gobs
+  - gru_gobs
+  - transformer_gobs
+  - mlp_gnet
+  - rnn_gnet
+  - gru_gnet
+  - transformer_gnet
+  - mlp_gnet_knn
+  - rnn_gnet_knn
+  - gru_gnet_knn
+  - transformer_gnet_knn
+  - mlp_gnet_trans
+  - rnn_gnet_trans
+  - gru_gnet_trans
+  - transformer_gnet_trans
+  - mlp_gnet_trans_knn
+  - rnn_gnet_trans_knn
+  - gru_gnet_trans_knn
+  - transformer_gnet_trans_knn

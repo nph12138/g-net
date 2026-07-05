@@ -1,0 +1,4 @@
+dataset: masld
+experiment_group: transition_base
+horizon: 1
+models: [locf, mlp, rnn, gru, transformer]

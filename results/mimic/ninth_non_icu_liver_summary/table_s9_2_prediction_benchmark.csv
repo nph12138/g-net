@@ -1,0 +1,19 @@
+data_version,model,n,final_rmse,final_mae,final_r2
+clinical_static,gru_gnet,5,0.274 ± 0.003,0.168 ± 0.005,0.875 ± 0.003
+clinical_static,gru_gnet_knn,5,0.278 ± 0.002,0.168 ± 0.004,0.871 ± 0.003
+clinical_static,gru_gobs,5,0.281 ± 0.002,0.173 ± 0.002,0.867 ± 0.002
+clinical_static,gru,5,0.282 ± 0.002,0.171 ± 0.003,0.867 ± 0.002
+clinical_static,transformer_gnet,5,0.303 ± 0.003,0.184 ± 0.003,0.855 ± 0.002
+clinical_static,transformer,5,0.313 ± 0.004,0.196 ± 0.004,0.841 ± 0.005
+clinical_static,gru_gnet_trans,5,0.318 ± 0.002,0.196 ± 0.004,0.835 ± 0.002
+clinical_static,gru_gnet_trans_knn,5,0.324 ± 0.002,0.200 ± 0.004,0.829 ± 0.002
+clinical_treatment,gru_gnet,5,0.276 ± 0.006,0.172 ± 0.004,0.875 ± 0.006
+clinical_treatment,gru,5,0.281 ± 0.003,0.175 ± 0.006,0.868 ± 0.002
+core,gru_gnet,5,0.281 ± 0.004,0.175 ± 0.006,0.868 ± 0.003
+core,gru,5,0.282 ± 0.002,0.171 ± 0.003,0.867 ± 0.002
+core,gru_gnet_knn,5,0.282 ± 0.002,0.172 ± 0.004,0.866 ± 0.002
+core,gru_gobs,5,0.285 ± 0.004,0.178 ± 0.007,0.863 ± 0.004
+core,transformer_gnet,5,0.305 ± 0.010,0.191 ± 0.007,0.851 ± 0.011
+core,transformer,5,0.313 ± 0.004,0.196 ± 0.004,0.841 ± 0.005
+core,gru_gnet_trans,5,0.322 ± 0.002,0.196 ± 0.003,0.831 ± 0.002
+core,gru_gnet_trans_knn,5,0.328 ± 0.002,0.202 ± 0.002,0.824 ± 0.002

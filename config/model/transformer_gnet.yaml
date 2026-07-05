@@ -1,0 +1,9 @@
+model_name: transformer_gnet
+type: deep_gnet
+hidden_dim: 128
+n_heads: 4
+num_layers: 2
+explicit_dim: 16
+latent_dim: 16
+profile_dropout: 0.05
+

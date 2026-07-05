@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "masld_same_time_correlation_matrix": true,
+  "mimic_same_time_correlation_matrix": true,
+  "masld_lagged_influence_matrix": true,
+  "mimic_lagged_influence_matrix": true,
+  "masld_counterfactual_response_matrix": true,
+  "mimic_counterfactual_response_matrix": true,
+  "shared_specific_reversed_edge_tables": true,
+  "bootstrap_ci_and_fdr": true,
+  "graph_level_similarity_metrics": true,
+  "conserved_static_network_figure": true,
+  "n_bootstrap": 1000,
+  "edge_threshold": 0.1,
+  "min_pair_n": 30,
+  "features": [
+    "FIB-4",
+    "AST",
+    "ALT",
+    "PLT",
+    "GGT",
+    "ALP",
+    "TBIL",
+    "ALB",
+    "BMI",
+    "glucose",
+    "TG",
+    "HDL-C",
+    "LDL-C",
+    "TC"
+  ]
+}

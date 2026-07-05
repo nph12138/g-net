@@ -1,0 +1,11 @@
+pair,seed,predictions_identical,max_abs_diff,mean_abs_diff
+gru_gnet vs gru_gnet_knn,0,False,1.0925731658935547,0.09180552512407303
+gru_gnet vs gru_gnet_knn,1,False,0.7787132263183594,0.03921980783343315
+gru_gnet vs gru_gnet_knn,2,False,0.8955413699150085,0.060491468757390976
+gru_gnet vs gru_gnet_knn,3,False,0.6651163697242737,0.03729129582643509
+gru_gnet vs gru_gnet_knn,4,False,3.345395088195801,0.12320935726165771
+gru_gnet_trans vs gru_gnet_trans_knn,0,False,0.47285735607147217,0.0270129032433033
+gru_gnet_trans vs gru_gnet_trans_knn,1,False,0.20797652006149292,0.00991151574999094
+gru_gnet_trans vs gru_gnet_trans_knn,2,False,1.8135132789611816,0.09714572131633759
+gru_gnet_trans vs gru_gnet_trans_knn,3,False,4.070762634277344,0.15964201092720032
+gru_gnet_trans vs gru_gnet_trans_knn,4,False,0.1838546097278595,0.009899389930069447

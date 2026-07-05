@@ -1,0 +1,7 @@
+model_name: gru_gnet
+type: deep_gnet
+hidden_dim: 128
+explicit_dim: 16
+latent_dim: 16
+profile_dropout: 0.05
+

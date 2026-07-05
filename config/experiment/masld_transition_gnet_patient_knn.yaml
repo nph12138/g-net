@@ -1,0 +1,4 @@
+dataset: masld
+experiment_group: transition_gnet_patient_knn
+horizon: 1
+models: [mlp_gnet_knn, rnn_gnet_knn, gru_gnet_knn, transformer_gnet_knn]

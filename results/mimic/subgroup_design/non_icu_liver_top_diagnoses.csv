@@ -1,0 +1,51 @@
+icd_version,icd_code,long_title,admissions
+10,K766,Portal hypertension,1725
+10,K7031,Alcoholic cirrhosis of liver with ascites,1068
+10,K7469,Other cirrhosis of liver,832
+9,5715,Cirrhosis of liver without mention of alcohol,764
+9,5712,Alcoholic cirrhosis of liver,680
+10,K7290,"Hepatic failure, unspecified without coma",662
+9,5723,Portal hypertension,629
+10,K7030,Alcoholic cirrhosis of liver without ascites,558
+10,K7581,Nonalcoholic steatohepatitis (NASH),536
+10,B1920,Unspecified viral hepatitis C without hepatic coma,454
+9,07054,Chronic hepatitis C without mention of hepatic coma,414
+10,K7460,Unspecified cirrhosis of liver,390
+10,C220,Liver cell carcinoma,359
+10,K7200,Acute and subacute hepatic failure without coma,329
+9,5722,Hepatic encephalopathy,320
+10,K7040,Alcoholic hepatic failure without coma,290
+10,K760,"Fatty (change of) liver, not elsewhere classified",289
+10,K7011,Alcoholic hepatitis with ascites,273
+9,1550,"Malignant neoplasm of liver, primary",255
+9,07070,Unspecified viral hepatitis C without hepatic coma,246
+10,B182,Chronic viral hepatitis C,233
+9,5711,Acute alcoholic hepatitis,232
+10,B181,Chronic viral hepatitis B without delta-agent,232
+10,K7010,Alcoholic hepatitis without ascites,222
+10,K767,Hepatorenal syndrome,215
+9,5718,Other chronic nonalcoholic liver disease,201
+10,C221,Intrahepatic bile duct carcinoma,198
+10,B1910,Unspecified viral hepatitis B without hepatic coma,197
+10,K750,Abscess of liver,194
+9,5724,Hepatorenal syndrome,169
+10,K754,Autoimmune hepatitis,156
+9,570,Acute and subacute necrosis of liver,126
+9,07044,Chronic hepatitis C with hepatic coma,116
+10,K761,Chronic passive congestion of liver,113
+9,5728,Other sequelae of chronic liver disease,110
+9,07032,Chronic viral hepatitis B without mention of hepatic coma without mention of hepatitis delta,106
+10,K7689,Other specified diseases of liver,102
+10,K7210,Chronic hepatic failure without coma,102
+9,5720,Abscess of liver,101
+9,5733,"Hepatitis, unspecified",96
+9,5738,Other specified disorders of liver,96
+9,1551,Malignant neoplasm of intrahepatic bile ducts,88
+10,K743,Primary biliary cirrhosis,88
+9,57142,Autoimmune hepatitis,76
+10,K769,"Liver disease, unspecified",75
+9,07030,"Viral hepatitis B without mention of hepatic coma, acute or unspecified, without mention of hepatitis delta",62
+10,K719,"Toxic liver disease, unspecified",60
+9,07071,Unspecified viral hepatitis C with hepatic coma,59
+10,K7110,"Toxic liver disease with hepatic necrosis, without coma",49
+10,K7681,Hepatopulmonary syndrome,47

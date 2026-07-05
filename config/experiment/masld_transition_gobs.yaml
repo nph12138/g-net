@@ -1,0 +1,4 @@
+dataset: masld
+experiment_group: transition_gobs
+horizon: 1
+models: [mlp_gobs, rnn_gobs, gru_gobs, transformer_gobs]

@@ -1,0 +1,21 @@
+dataset:
+  name: masld
+  path: data/masld/datasets.h5
+  split_keys:
+    train: train
+    val: val
+    test: test
+  allow_synthetic_fallback: false
+  standardize: true
+  standardize_using_train_only: true
+  task: one_step
+  horizon: 1
+  use_static: true
+  use_time_delta: true
+  use_masks: true
+  feature_groups: masld_default
+
+dataset_name: masld
+history_length: 4
+horizon: 1
+batch_size: 16

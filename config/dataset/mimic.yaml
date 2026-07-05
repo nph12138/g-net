@@ -1,0 +1,8 @@
+dataset: mimic
+data_path: data/mimic/mimic_masld_like_24h_5step.h5
+history_length: 4
+horizon: 1
+batch_size: 16
+task: transition_next_visit_prediction
+standardization: train_split_only
+allow_synthetic_fallback_for_dry_run: false

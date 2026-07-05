@@ -1,0 +1,974 @@
+{
+  "dataset": "mimic",
+  "h5_path": "/mnt/sda/nph/project/g-net/data/processed/mimic4_with_comorbidities_masld_format.h5",
+  "exists": true,
+  "file_size_bytes": 38058358,
+  "generated_at": "2026-05-12T21:47:18Z",
+  "tree": [
+    "- `meta/`",
+    "- `meta/feature_names`: shape=(17,), dtype=object",
+    "- `meta/static_names`: shape=(3,), dtype=object",
+    "- `test/`",
+    "- `test/active_entries`: shape=(3191, 60, 1), dtype=float32",
+    "- `test/auxiliary_time_delta`: shape=(3191, 60, 1), dtype=float32",
+    "- `test/current_treatments`: shape=(3191, 60, 1), dtype=float32",
+    "- `test/dates`: shape=(3191, 60), dtype=float32",
+    "- `test/feature_mask_outputs`: shape=(3191, 60, 17), dtype=float32",
+    "- `test/feature_mask_treatments`: shape=(3191, 60, 1), dtype=float32",
+    "- `test/feature_mask_vitals`: shape=(3191, 60, 17), dtype=float32",
+    "- `test/is_diabetes`: shape=(3191, 1), dtype=float32",
+    "- `test/is_hypertension`: shape=(3191, 1), dtype=float32",
+    "- `test/is_smoking`: shape=(3191, 60, 1), dtype=float32",
+    "- `test/outputs`: shape=(3191, 60, 17), dtype=float32",
+    "- `test/patient_ids`: shape=(3191,), dtype=|S50",
+    "- `test/prev_output_mask`: shape=(3191, 60, 17), dtype=float32",
+    "- `test/prev_outputs`: shape=(3191, 60, 17), dtype=float32",
+    "- `test/prev_treatments`: shape=(3191, 60, 1), dtype=float32",
+    "- `test/sequence_lengths`: shape=(3191,), dtype=int32",
+    "- `test/static_features`: shape=(3191, 3), dtype=float32",
+    "- `test/target_mask`: shape=(3191, 60, 17), dtype=float32",
+    "- `test/vitals`: shape=(3191, 60, 17), dtype=float32",
+    "- `train/`",
+    "- `train/active_entries`: shape=(15909, 60, 1), dtype=float32",
+    "- `train/auxiliary_time_delta`: shape=(15909, 60, 1), dtype=float32",
+    "- `train/current_treatments`: shape=(15909, 60, 1), dtype=float32",
+    "- `train/dates`: shape=(15909, 60), dtype=float32",
+    "- `train/feature_mask_outputs`: shape=(15909, 60, 17), dtype=float32",
+    "- `train/feature_mask_treatments`: shape=(15909, 60, 1), dtype=float32",
+    "- `train/feature_mask_vitals`: shape=(15909, 60, 17), dtype=float32",
+    "- `train/is_diabetes`: shape=(15909, 1), dtype=float32",
+    "- `train/is_hypertension`: shape=(15909, 1), dtype=float32",
+    "- `train/is_smoking`: shape=(15909, 60, 1), dtype=float32",
+    "- `train/outputs`: shape=(15909, 60, 17), dtype=float32",
+    "- `train/patient_ids`: shape=(15909,), dtype=|S50",
+    "- `train/prev_output_mask`: shape=(15909, 60, 17), dtype=float32",
+    "- `train/prev_outputs`: shape=(15909, 60, 17), dtype=float32",
+    "- `train/prev_treatments`: shape=(15909, 60, 1), dtype=float32",
+    "- `train/sequence_lengths`: shape=(15909,), dtype=int32",
+    "- `train/static_features`: shape=(15909, 3), dtype=float32",
+    "- `train/target_mask`: shape=(15909, 60, 17), dtype=float32",
+    "- `train/vitals`: shape=(15909, 60, 17), dtype=float32",
+    "- `val/`",
+    "- `val/active_entries`: shape=(2170, 60, 1), dtype=float32",
+    "- `val/auxiliary_time_delta`: shape=(2170, 60, 1), dtype=float32",
+    "- `val/current_treatments`: shape=(2170, 60, 1), dtype=float32",
+    "- `val/dates`: shape=(2170, 60), dtype=float32",
+    "- `val/feature_mask_outputs`: shape=(2170, 60, 17), dtype=float32",
+    "- `val/feature_mask_treatments`: shape=(2170, 60, 1), dtype=float32",
+    "- `val/feature_mask_vitals`: shape=(2170, 60, 17), dtype=float32",
+    "- `val/is_diabetes`: shape=(2170, 1), dtype=float32",
+    "- `val/is_hypertension`: shape=(2170, 1), dtype=float32",
+    "- `val/is_smoking`: shape=(2170, 60, 1), dtype=float32",
+    "- `val/outputs`: shape=(2170, 60, 17), dtype=float32",
+    "- `val/patient_ids`: shape=(2170,), dtype=|S50",
+    "- `val/prev_output_mask`: shape=(2170, 60, 17), dtype=float32",
+    "- `val/prev_outputs`: shape=(2170, 60, 17), dtype=float32",
+    "- `val/prev_treatments`: shape=(2170, 60, 1), dtype=float32",
+    "- `val/sequence_lengths`: shape=(2170,), dtype=int32",
+    "- `val/static_features`: shape=(2170, 3), dtype=float32",
+    "- `val/target_mask`: shape=(2170, 60, 17), dtype=float32",
+    "- `val/vitals`: shape=(2170, 60, 17), dtype=float32"
+  ],
+  "meta": {
+    "feature_names": [
+      "heart_rate",
+      "sbp",
+      "dbp",
+      "mbp",
+      "resp_rate",
+      "temperature",
+      "spo2",
+      "glucose",
+      "bicarbonate",
+      "bun",
+      "creatinine",
+      "chloride",
+      "sodium",
+      "potassium",
+      "hematocrit",
+      "hemoglobin",
+      "platelet"
+    ],
+    "static_names": [
+      "gender",
+      "age",
+      "race"
+    ]
+  },
+  "splits": {
+    "train": {
+      "keys": [
+        "active_entries",
+        "auxiliary_time_delta",
+        "current_treatments",
+        "dates",
+        "feature_mask_outputs",
+        "feature_mask_treatments",
+        "feature_mask_vitals",
+        "is_diabetes",
+        "is_hypertension",
+        "is_smoking",
+        "outputs",
+        "patient_ids",
+        "prev_output_mask",
+        "prev_outputs",
+        "prev_treatments",
+        "sequence_lengths",
+        "static_features",
+        "target_mask",
+        "vitals"
+      ],
+      "datasets": {
+        "active_entries": {
+          "shape": [
+            15909,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.6924445033073425
+        },
+        "auxiliary_time_delta": {
+          "shape": [
+            15909,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "current_treatments": {
+          "shape": [
+            15909,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "dates": {
+          "shape": [
+            15909,
+            60
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "feature_mask_outputs": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "feature_mask_treatments": {
+          "shape": [
+            15909,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "feature_mask_vitals": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "is_diabetes": {
+          "shape": [
+            15909,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.20636117458343506
+        },
+        "is_hypertension": {
+          "shape": [
+            15909,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.5474888682365417
+        },
+        "is_smoking": {
+          "shape": [
+            15909,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.847130537033081
+        },
+        "outputs": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -241395.0,
+          "max": 3333330.0,
+          "mean": 53.54108428955078
+        },
+        "patient_ids": {
+          "shape": [
+            15909
+          ],
+          "dtype": "|S50",
+          "sample": [
+            "31730379",
+            "31857512",
+            "31743390",
+            "36511172",
+            "31108607",
+            "38327688",
+            "36801689",
+            "31209355",
+            "32254049",
+            "37401146"
+          ]
+        },
+        "prev_output_mask": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.2474774420261383
+        },
+        "prev_outputs": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -241395.0,
+          "max": 3333330.0,
+          "mean": 54.48226547241211
+        },
+        "prev_treatments": {
+          "shape": [
+            15909,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "sequence_lengths": {
+          "shape": [
+            15909
+          ],
+          "dtype": "int32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 60.0,
+          "max": 60.0,
+          "mean": 60.0
+        },
+        "static_features": {
+          "shape": [
+            15909,
+            3
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 91.0,
+          "mean": 19.89588737487793
+        },
+        "target_mask": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.240390807390213
+        },
+        "vitals": {
+          "shape": [
+            15909,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        }
+      },
+      "sample_count": 15909,
+      "sequence_length": 60,
+      "feature_dim": 17
+    },
+    "val": {
+      "keys": [
+        "active_entries",
+        "auxiliary_time_delta",
+        "current_treatments",
+        "dates",
+        "feature_mask_outputs",
+        "feature_mask_treatments",
+        "feature_mask_vitals",
+        "is_diabetes",
+        "is_hypertension",
+        "is_smoking",
+        "outputs",
+        "patient_ids",
+        "prev_output_mask",
+        "prev_outputs",
+        "prev_treatments",
+        "sequence_lengths",
+        "static_features",
+        "target_mask",
+        "vitals"
+      ],
+      "datasets": {
+        "active_entries": {
+          "shape": [
+            2170,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.694777250289917
+        },
+        "auxiliary_time_delta": {
+          "shape": [
+            2170,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "current_treatments": {
+          "shape": [
+            2170,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "dates": {
+          "shape": [
+            2170,
+            60
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "feature_mask_outputs": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "feature_mask_treatments": {
+          "shape": [
+            2170,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "feature_mask_vitals": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "is_diabetes": {
+          "shape": [
+            2170,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.20737327635288239
+        },
+        "is_hypertension": {
+          "shape": [
+            2170,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.5589861869812012
+        },
+        "is_smoking": {
+          "shape": [
+            2170,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.8589861989021301
+        },
+        "outputs": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -1.0,
+          "max": 999999.0,
+          "mean": 45.384544372558594
+        },
+        "patient_ids": {
+          "shape": [
+            2170
+          ],
+          "dtype": "|S50",
+          "sample": [
+            "32614829",
+            "34120481",
+            "30612502",
+            "36746901",
+            "33800775",
+            "34069481",
+            "39620348",
+            "30790882",
+            "37518571",
+            "35710683"
+          ]
+        },
+        "prev_output_mask": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.24791541695594788
+        },
+        "prev_outputs": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -1.0,
+          "max": 999999.0,
+          "mean": 46.205474853515625
+        },
+        "prev_treatments": {
+          "shape": [
+            2170,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "sequence_lengths": {
+          "shape": [
+            2170
+          ],
+          "dtype": "int32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 60.0,
+          "max": 60.0,
+          "mean": 60.0
+        },
+        "static_features": {
+          "shape": [
+            2170,
+            3
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 91.0,
+          "mean": 19.880645751953125
+        },
+        "target_mask": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.24093973636627197
+        },
+        "vitals": {
+          "shape": [
+            2170,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        }
+      },
+      "sample_count": 2170,
+      "sequence_length": 60,
+      "feature_dim": 17
+    },
+    "test": {
+      "keys": [
+        "active_entries",
+        "auxiliary_time_delta",
+        "current_treatments",
+        "dates",
+        "feature_mask_outputs",
+        "feature_mask_treatments",
+        "feature_mask_vitals",
+        "is_diabetes",
+        "is_hypertension",
+        "is_smoking",
+        "outputs",
+        "patient_ids",
+        "prev_output_mask",
+        "prev_outputs",
+        "prev_treatments",
+        "sequence_lengths",
+        "static_features",
+        "target_mask",
+        "vitals"
+      ],
+      "datasets": {
+        "active_entries": {
+          "shape": [
+            3191,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.6817716360092163
+        },
+        "auxiliary_time_delta": {
+          "shape": [
+            3191,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "current_treatments": {
+          "shape": [
+            3191,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "dates": {
+          "shape": [
+            3191,
+            60
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "feature_mask_outputs": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "feature_mask_treatments": {
+          "shape": [
+            3191,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "feature_mask_vitals": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "is_diabetes": {
+          "shape": [
+            3191,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.2074584811925888
+        },
+        "is_hypertension": {
+          "shape": [
+            3191,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.5462237596511841
+        },
+        "is_smoking": {
+          "shape": [
+            3191,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.8508304357528687
+        },
+        "outputs": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -27.0,
+          "max": 1276100.0,
+          "mean": 36.835758209228516
+        },
+        "patient_ids": {
+          "shape": [
+            3191
+          ],
+          "dtype": "|S50",
+          "sample": [
+            "36518042",
+            "35495745",
+            "37257991",
+            "35615645",
+            "37793276",
+            "32313856",
+            "38396037",
+            "39208069",
+            "36439238",
+            "37315391"
+          ]
+        },
+        "prev_output_mask": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.24435237050056458
+        },
+        "prev_outputs": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -27.0,
+          "max": 1276100.0,
+          "mean": 37.97172546386719
+        },
+        "prev_treatments": {
+          "shape": [
+            3191,
+            60,
+            1
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "sequence_lengths": {
+          "shape": [
+            3191
+          ],
+          "dtype": "int32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 60.0,
+          "max": 60.0,
+          "mean": 60.0
+        },
+        "static_features": {
+          "shape": [
+            3191,
+            3
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 91.0,
+          "mean": 19.99195671081543
+        },
+        "target_mask": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.23697377741336823
+        },
+        "vitals": {
+          "shape": [
+            3191,
+            60,
+            17
+          ],
+          "dtype": "float32",
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        }
+      },
+      "sample_count": 3191,
+      "sequence_length": 60,
+      "feature_dim": 17
+    }
+  },
+  "presence": {
+    "has_mask": true,
+    "has_static": true,
+    "has_patient_id": true,
+    "has_time_delta": true,
+    "has_active_entries": true,
+    "is_transition_format": true
+  },
+  "mapping": {
+    "x": "split/prev_outputs",
+    "x_mask": "split/prev_output_mask when present; otherwise finite(prev_outputs)",
+    "y": "split/outputs",
+    "y_mask": "split/target_mask when present; otherwise split/feature_mask_outputs or finite(outputs)",
+    "time_delta": "split/auxiliary_time_delta if present",
+    "static": "split/static_features",
+    "static_mask": "finite(static_features)",
+    "active": "split/active_entries",
+    "patient_id": "split/patient_ids for trace metadata; split-local integer index for latent table"
+  },
+  "missing_required_fields": [],
+  "adaptation_plan": [
+    "Use transition-format state prediction: historical clinical state x predicts next clinical state y.",
+    "Treat any auxiliary covariates as non-primary features and do not feed them as the main task input unless explicitly ablated.",
+    "Use train split only to fit state standardization statistics.",
+    "Use masks to exclude missing targets from loss; replace non-finite x/y/static values with zero after mask creation.",
+    "Use real H5 by default; allow synthetic only when explicitly requested."
+  ],
+  "system_groups": {
+    "vitals": [
+      "heart_rate",
+      "sbp",
+      "dbp",
+      "mbp",
+      "resp_rate",
+      "temperature",
+      "spo2"
+    ],
+    "chemistry": [
+      "glucose",
+      "bicarbonate",
+      "bun",
+      "creatinine",
+      "chloride",
+      "sodium",
+      "potassium"
+    ],
+    "blood": [
+      "hematocrit",
+      "hemoglobin",
+      "platelet"
+    ]
+  }
+}

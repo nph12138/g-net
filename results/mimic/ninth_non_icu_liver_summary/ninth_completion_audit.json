@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "prediction_complete": true,
+  "association_complete": true,
+  "transfer_complete": true,
+  "subgroup_summary": true,
+  "tables": true,
+  "figures": true
+}

@@ -1,0 +1,6 @@
+dataset: masld
+experiment_group: multistep
+horizon: 3
+models: [gru, gru_gnet, transformer, transformer_gnet]
+status: interface_only
+

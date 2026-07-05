@@ -1,0 +1,4 @@
+dataset: masld
+experiment_group: transition_gnet_transition
+horizon: 1
+models: [mlp_gnet_trans, rnn_gnet_trans, gru_gnet_trans, transformer_gnet_trans]

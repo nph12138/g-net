@@ -1,0 +1,43 @@
+{
+  "status": "incomplete",
+  "data_versions": [
+    "core",
+    "clinical_static",
+    "clinical_treatment"
+  ],
+  "model_seed_counts": {
+    "core": {
+      "gru": 5,
+      "gru_gobs": 5,
+      "gru_gnet": 5,
+      "gru_gnet_knn": 5,
+      "gru_gnet_trans": 5,
+      "gru_gnet_trans_knn": 5,
+      "transformer": 5,
+      "transformer_gnet": 5
+    },
+    "clinical_static": {
+      "gru": 5,
+      "gru_gobs": 5,
+      "gru_gnet": 5,
+      "gru_gnet_knn": 5,
+      "gru_gnet_trans": 5,
+      "gru_gnet_trans_knn": 5,
+      "transformer": 5,
+      "transformer_gnet": 5
+    },
+    "clinical_treatment": {
+      "gru": 5,
+      "gru_gobs": 0,
+      "gru_gnet": 5,
+      "gru_gnet_knn": 0,
+      "gru_gnet_trans": 0,
+      "gru_gnet_trans_knn": 0,
+      "transformer": 0,
+      "transformer_gnet": 0
+    }
+  },
+  "summary_exists": true,
+  "feature_metrics_exists": true,
+  "knn_audit_exists": true
+}

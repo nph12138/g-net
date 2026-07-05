@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "main_model_seed_counts": {
+    "gru": 5,
+    "gru_gobs": 5,
+    "gru_gnet": 5,
+    "gru_gnet_knn": 5,
+    "gru_gnet_trans": 5,
+    "gru_gnet_trans_knn": 5,
+    "transformer": 5,
+    "transformer_gnet": 5
+  },
+  "sensitivity_seed_counts": {
+    "12h_5step/gru": 5,
+    "12h_5step/gru_gnet": 5,
+    "48h_3step/gru": 5,
+    "48h_3step/gru_gnet": 5
+  },
+  "main_5seed_complete": true,
+  "sensitivity_complete": true,
+  "knn_predictions_nonidentical": true,
+  "feature_metrics_output": true,
+  "final_transition_output": true,
+  "coverage_missingness_reported": true
+}

@@ -1,0 +1,13 @@
+intervention,admissions_anytime,fraction_anytime,admissions_first5days,fraction_first5days,top_drug_examples
+anticoagulant,6383,0.8705673758865248,6104,0.8325150027277687,Heparin (7504); Heparin Flush (10 units/ml) (2863); Warfarin (2343); Heparin Sodium (1346); Heparin Dwell (1000 Units/mL) (958)
+ppi,4941,0.6738952536824877,4500,0.613747954173486,Pantoprazole (4213); Omeprazole (2776); Pantoprazole Sodium (241); Lansoprazole Oral Disintegrating Tab (171); Esomeprazole sodium (24)
+antibiotics,4775,0.6512547735951991,4144,0.5651936715766503,Vancomycin (5062); Ciprofloxacin HCl (2109); Piperacillin-Tazobactam (1227); MetroNIDAZOLE (1132); Meropenem (634)
+opioid,4525,0.6171576650300055,4133,0.5636933987997818,HYDROmorphone (Dilaudid) (7227); OxyCODONE (Immediate Release) (5416); OxycoDONE (Immediate Release)  (3233); Morphine Sulfate (2799); TraMADol (881)
+lactulose_or_rifaximin,3673,0.5009547190398255,3419,0.46631205673758863,Lactulose (10051); Rifaximin (1686); rifAXIMin (1102); Lactulose Enema (589)
+diuretics,4109,0.5604200763775232,3371,0.45976541189307146,Furosemide (19141); Spironolactone (6878); Torsemide (2392); Bumetanide (514); Metolazone (165)
+albumin_infusion,2939,0.4008456082924168,2598,0.35433715220949263,Albumin 25% (12.5g / 50mL) (8805); Albumin 25% (2700); Albumin 5% (12.5g / 250mL) (388); Albumin 5% (25g / 500mL) (349); Albumin 5% (222)
+insulin,2655,0.3621112929623568,2469,0.3367430441898527,Insulin (28642); Insulin (Regular) for Hyperkalemia (275); Insulin Regular Human (U-500) (239); Insulin Syringe U-500 (160); Insulin Human Regular (78)
+corticosteroids,1949,0.26582105837424985,1489,0.2030823786142935,PredniSONE (2924); Dexamethasone (880); MethylPREDNISolone Sodium Succ (834); Hydrocortisone Na Succ. (300); Hydrocortisone (200)
+statin,1228,0.16748499727223132,1110,0.1513911620294599,Atorvastatin (845); Simvastatin (280); Pravastatin (137); Rosuvastatin Calcium (114)
+vasopressor_proxy,1080,0.14729950900163666,811,0.11061102018548827,"Midodrine (1794); Lidocaine 1%/Epinephrine 1:100,000 (81); Phenylephrine (59); EPINEPHrine (EpiPEN) (50); Norepinephrine (46)"
+glucose_lowering_noninsulin,194,0.02645935624659029,107,0.014593562465902892,MetFORMIN (Glucophage) (121); GlipiZIDE (79); MetFORMIN XR (Glucophage XR) (34); GlipiZIDE XL (33); GlyBURIDE (24)

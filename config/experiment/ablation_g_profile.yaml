@@ -1,0 +1,3 @@
+experiment_group: ablation_g_profile
+models: [mlp, mlp_gobs, mlp_glatent, mlp_gnet, mlp_gnet_adapt, gru, gru_gobs, gru_glatent, gru_gnet, gru_gnet_adapt, transformer, transformer_gobs, transformer_glatent, transformer_gnet, transformer_gnet_adapt]
+

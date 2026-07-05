@@ -1,0 +1,5 @@
+experiment_group: ablation_adaptation
+models: [gru_gnet, gru_gnet_adapt, transformer_gnet, transformer_gnet_adapt]
+adaptation_steps: [0, 5, 10, 20, 50, 100]
+history_lengths: [1, 2, 3, 4]
+

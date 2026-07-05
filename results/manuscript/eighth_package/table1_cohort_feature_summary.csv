@@ -1,0 +1,3 @@
+Cohort,Patients/subjects,Admissions,Prediction samples/transitions,Temporal representation,Main task,Features modeled,"Age, mean",Female proportion or coded gender mean,"BMI, median",FIB-4 observed values,FIB-4 missing fraction
+MASLD,13142,NA,15934,Irregular health examination visits,Up to 4 recent visits -> next visit,28,-0.3153470329720067,0.7056003652412114,20.079601287841797,104164,0.20739613453051287
+MIMIC-IV,18598,29876,119504,24-hour bins over first 5 hospital days,Day 1-4 -> day 5,14,58.723222653635034,available as static gender,27.200000762939453,137912,0.0767706520283839

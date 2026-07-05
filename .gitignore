@@ -1,0 +1,43 @@
+# Local environments and caches
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.tools/
+
+# Large or sensitive data
+data/
+legacy_archive/
+
+# Raw training artifacts
+*.pt
+*.pth
+*.pkl
+*.npz
+*.log
+checkpoint_best*
+predictions.*
+train.log
+environment.json
+batch_shapes.json
+system_metrics.csv
+status.json
+
+# Result run directories that are too noisy for GPT review
+results/**/seed_*/
+results/**/runs/
+results/**/transfer_predictions/
+results/logs/
+
+# Row-level or high-noise analysis exports
+results/mimic/subgroup_design/mimic_24h5step_cohort_with_subgroup_flags.csv
+results/masld/fourth_benchmark/gru_gnet_seed0_latent_phenotypes.csv
+results/cross_domain/*/latent_alignment_pca_points.csv
+
+# Keep result summaries, tables, figures, and docs trackable
+!results/**/*.csv
+!results/**/*.md
+!results/**/*.json
+!results/**/*.png
+!results/**/*.svg
+!results/**/*.tex

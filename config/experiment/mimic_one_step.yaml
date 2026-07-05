@@ -1,0 +1,5 @@
+dataset: mimic
+experiment_group: main
+horizon: 1
+models: [locf, mlp, rnn, gru, transformer, gru_gnet, gru_gnet_adapt, transformer_gnet, transformer_gnet_adapt]
+

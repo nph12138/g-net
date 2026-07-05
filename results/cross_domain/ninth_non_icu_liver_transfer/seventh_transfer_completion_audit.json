@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "shared_feature_panel_data": true,
+  "in_domain_baselines": true,
+  "direct_transfer": true,
+  "transfer_with_latent_adaptation": true,
+  "pretrain_finetune_mimic_to_masld": true,
+  "feature_level_transfer_gap": true,
+  "latent_alignment_figure": true,
+  "interpretation_document": true,
+  "models": [
+    "gru",
+    "gru_gnet"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "normalization": "target calibration normalization for target-domain loaders"
+}

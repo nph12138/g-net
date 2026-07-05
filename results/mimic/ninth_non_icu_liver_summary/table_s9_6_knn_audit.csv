@@ -1,0 +1,21 @@
+data_version,pair,seed,predictions_identical,max_abs_diff,mean_abs_diff
+core,gru_gnet vs gru_gnet_knn,0,False,0.8764878511428833,0.058839876204729
+core,gru_gnet vs gru_gnet_knn,1,False,1.471846580505371,0.0923430770635604
+core,gru_gnet vs gru_gnet_knn,2,False,0.825969398021698,0.0567401349544525
+core,gru_gnet vs gru_gnet_knn,3,False,0.8041532039642334,0.0592858716845512
+core,gru_gnet vs gru_gnet_knn,4,False,0.9681951999664308,0.0855893492698669
+core,gru_gnet_trans vs gru_gnet_trans_knn,0,False,0.5138883590698242,0.0525436699390411
+core,gru_gnet_trans vs gru_gnet_trans_knn,1,False,0.5296920537948608,0.0531123504042625
+core,gru_gnet_trans vs gru_gnet_trans_knn,2,False,0.5458383560180664,0.0532475300133228
+core,gru_gnet_trans vs gru_gnet_trans_knn,3,False,0.5042162537574768,0.0434534177184104
+core,gru_gnet_trans vs gru_gnet_trans_knn,4,False,0.5650513172149658,0.0538556352257728
+clinical_static,gru_gnet vs gru_gnet_knn,0,False,0.8223422765731812,0.0723302215337753
+clinical_static,gru_gnet vs gru_gnet_knn,1,False,1.430647850036621,0.073717400431633
+clinical_static,gru_gnet vs gru_gnet_knn,2,False,0.7328722476959229,0.0562680400907993
+clinical_static,gru_gnet vs gru_gnet_knn,3,False,0.7183507084846497,0.0407943315804004
+clinical_static,gru_gnet vs gru_gnet_knn,4,False,0.8643646240234375,0.0593935027718544
+clinical_static,gru_gnet_trans vs gru_gnet_trans_knn,0,False,1.326521396636963,0.0707000419497489
+clinical_static,gru_gnet_trans vs gru_gnet_trans_knn,1,False,0.6004060506820679,0.0533962473273277
+clinical_static,gru_gnet_trans vs gru_gnet_trans_knn,2,False,0.5880705714225769,0.053619660437107
+clinical_static,gru_gnet_trans vs gru_gnet_trans_knn,3,False,0.6639511585235596,0.0533410347998142
+clinical_static,gru_gnet_trans vs gru_gnet_trans_knn,4,False,0.7880167961120605,0.0740019902586937

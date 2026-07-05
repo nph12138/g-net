@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "main_tables": true,
+  "supplementary_tables": true,
+  "figure_inventory": true,
+  "ready_figures_copied": true,
+  "manuscript_outline": true,
+  "writing_plan_document": true,
+  "recommended_title": "Cross-timescale patient digital twins reveal conserved and context-specific liver-metabolic biomarker couplings in chronic MASLD and acute hospitalization"
+}

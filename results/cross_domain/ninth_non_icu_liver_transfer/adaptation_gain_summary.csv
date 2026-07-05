@@ -1,0 +1,3 @@
+source_domain,target_domain,model,direct_rmse,adapted_rmse,adaptation_gain
+masld,mimic,gru_gnet,6.350668837626775,6.2942191660404205,0.05644967158635428
+mimic,masld,gru_gnet,0.8630669116973877,0.8206131309270859,0.04245378077030182
